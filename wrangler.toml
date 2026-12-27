@@ -1,0 +1,26 @@
+name = "givebench"
+main = "worker.mjs"
+compatibility_date = "2025-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/share/*", "/zh/share/*"]
+
+[env.prod]
+name = "givebench"
+routes = [
+  { pattern = "givebench.windseed.app/*", zone_name = "windseed.app" }
+]
+
+[env.prod.vars]
+WINDSEED_ACCOUNT_ORIGIN = "https://windseed.app"
+
+[[env.prod.d1_databases]]
+binding = "DB"
+database_name = "givebench-db"
+database_id = "f4995b8d-02da-4df5-8309-2c9b68767f78"
+
+[[env.prod.services]]
+binding = "WINDSEED_AUTH"
+service = "windseed-app"
