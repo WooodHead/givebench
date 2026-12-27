@@ -142,7 +142,7 @@ export default {
         heading: '把卡片体积稳稳控制在 2,048 字节以内',
         paragraphs: [
           '一旦加上多余的外部字体链接、重复样式属性或冗长内嵌 SVG，HTML 片段很快会膨胀。把 UTF-8 字节数压到 750 至 1,200 字节之间，关键在于克制：沿用系统无衬线字体栈、简短十六进制色值、紧凑的单行内联样式，去掉多余包裹层。',
-          '衡量真实体积请使用 `TextEncoder().encode(html).length` 而非字符串 `.length`，因为中文字符与部分货币符号在 UTF-8 中各占 3 字节。GiveBench 工作台第四页会实时统计准确的 UTF-8 字节数，方便粘贴前心里有底。',
+          '衡量真实体积请使用 `TextEncoder().encode(html).length` 而非字符长度 `.length`，因为中文字符与部分货币符号在 UTF-8 中各占 3 字节。GiveBench 工作台第四页会实时统计准确的 UTF-8 字节数，方便粘贴前心里有底。',
           '外层容器统一加上 `box-sizing:border-box` 与弹性换行，确保嵌入 320 像素窄手机边栏也不会撑出横向滚动条。',
         ],
         table: {
