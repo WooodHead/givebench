@@ -10,7 +10,7 @@ export default {
         paragraphs: [
           'Looking only at first-year subscription stickers hides the true total cost of running internal fundraising plans, campaign goal bars, and pledge CSV reviews across multiple storefronts. Verified marketplace listings show WooCommerce Donation priced at $129 per year (72 reviews, 4.1 average rating), WooCommerce Donations & Fundraising at $69 per year, WooCommerce Fundraising at $49 per year (8 reviews, 5.0 average), Zestard Easy Donation at $29 per year (8 reviews, 4.5 average), and Wix Get Donations at $3.49 per month ($41.88 per year, 21 reviews, 3.2 average).',
           'For a single storefront running one annual drive, paying $49 to $129 per year feels manageable. Yet agencies, multi-brand operators, and regional chapters overseeing 10 separate properties quickly watch per-site renewals pile up to $1,256 to $3,870 over 36 months—even when most sites only need goal budgeting math, fee gross-up tables, clean pledge CSV auditing, and a lightweight static progress bar rather than a heavy live payment gateway fork.',
-          'GiveBench carries a flat $19 one-time license covering internal planning, fee math, DN01–DN10 checks, local 5,000-row CSV hygiene, and under-2 KB HTML progress cards. It does not replace live checkout payment capture when you actually need on-site donation transactions; use live processors where real funds move, and eliminate redundant annual planning plugin bills where a flat local workbench covers the workflow. Budgeting software tools strictly by operational role keeps annual store overhead lean across quiet off-season months when no active campaign is running.',
+          'GiveBench carries a flat $19 one-time license covering internal planning, fee math, GV01–GV10 checks, local 5,000-row CSV hygiene, and under-2 KB HTML progress cards. It does not replace live checkout payment capture when you actually need on-site donation transactions; use live processors where real funds move, and eliminate redundant annual planning plugin bills where a flat local workbench covers the workflow. Budgeting software tools strictly by operational role keeps annual store overhead lean across quiet off-season months when no active campaign is running.',
         ],
         table: {
           headers: ['Product / Tool', 'Billing Cadence', '1 Site / 1 Year', '1 Site / 3 Years', '3 Sites / 3 Years', '10 Sites / 3 Years'],
@@ -89,7 +89,7 @@ export default {
           headers: ['Migration Step', 'Action Before Cancelling', 'Verification Check'],
           rows: [
             ['1. Audit active billing', 'Confirm zero open recurring donor subscriptions', 'Gateway dashboard shows 0 active legacy mandates'],
-            ['2. Export & clean archive', 'Download CSV & run DN01–DN10 local audit', 'Zero formula prefixes; masked team copy stored'],
+            ['2. Export & clean archive', 'Download CSV & run GV01–GV10 local audit', 'Zero formula prefixes; masked team copy stored'],
             ['3. Swap goal card', 'Replace heavy JS widget with static HTML card', 'Card size < 2 KB; mobile CLS remains 0.000'],
             ['4. Remove dead scripts', 'Deactivate unused plugin on live theme', 'Checkout completes cleanly at 390 px viewport'],
             ['5. Cancel auto-renew', 'Turn off renewal before billing anniversary', 'Saved invoice receipt confirming $0 next charge'],
@@ -129,7 +129,7 @@ export default {
         paragraphs: [
           '只看第一年标价很容易忽略长期续费负担。参考商品市场公开列表，WooCommerce Donation 定价为每年 129 美元（72 条评价，4.1 分），Donations & Fundraising 为每年 69 美元，Fundraising 为每年 49 美元（8 条评价，5.0 分），Zestard Easy Donation 为每年 29 美元（8 条评价，4.5 分），Wix Get Donations 为每月 3.49 美元即每年 41.88 美元（21 条评价，3.2 分）。',
           '对于每年只办一场活动的单店，49 至 129 美元尚可接受。但一旦代运营团队或地区分支管理 10 个独立站点，三年续费总额便高达 1,256 至 3,870 美元——即便其中大多数需求只是做目标测算、手续费补齐、认捐表格核查和轻量进度展示。',
-          'GiveBench 采用 19 美元一次买断定价，覆盖预算计算、DN01–DN10 风险核查、5,000 行本地表格清洗与低于 2 KB 静态进度卡。需要实际在线收款时仍应使用正规支付网关；把规划核查从按站续费插件里剥离出来，才能省下重复开支，避免在没有活动的淡季月份继续为空置插件付费。',
+          'GiveBench 采用 19 美元一次买断定价，覆盖预算计算、GV01–GV10 风险核查、5,000 行本地表格清洗与低于 2 KB 静态进度卡。需要实际在线收款时仍应使用正规支付网关；把规划核查从按站续费插件里剥离出来，才能省下重复开支，避免在没有活动的淡季月份继续为空置插件付费。',
         ],
         table: {
           headers: ['产品名称', '计费周期', '1 站 / 1 年', '1 站 / 3 年', '3 站 / 3 年', '10 站 / 3 年'],
@@ -208,7 +208,7 @@ export default {
           headers: ['迁移步骤', '取消前确认动作', '验收标准'],
           rows: [
             ['1. 核查活跃订阅', '检查支付后台是否还有旧周期扣款', '待扣款旧协议数量为 0'],
-            ['2. 导出并清洗归档', '下载 CSV 并运行 DN01–DN10 核查', '无公式风险且已生成脱敏副本'],
+            ['2. 导出并清洗归档', '下载 CSV 并运行 GV01–GV10 核查', '无公式风险且已生成脱敏副本'],
             ['3. 替换进度卡', '用静态 HTML 卡替代重型脚本', '体积 < 2 KB，手机 CLS 为 0.000'],
             ['4. 移除冗余脚本', '在正式站停用闲置插件', '390 px 结账流程正常完成'],
             ['5. 关闭自动续费', '续费日前取消自动扣款', '留存下次应扣金额为 $0 凭证'],

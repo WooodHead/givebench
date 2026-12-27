@@ -83,7 +83,7 @@ export default {
         paragraphs: [
           'Before printing campaign posters, scheduling newsletter drops, or embedding a progress card on a storefront, campaign leads should run a structured pre-launch stress test covering gross goal, refund and chargeback allowance, processor fee variance, match cap cutoffs, and fulfillment overhead for thank-you merchandise. Many teams celebrate hitting 100% on a storefront progress bar only to discover that 3% cancelled orders, 3.4% blended card fees, and branded tote shipping left them 11% short of the committed grant total.',
           'To build a reliable buffer, start from the non-negotiable target grant disbursement (for example, $40,000 net delivered). Add expected fulfillment or perk costs, divide by (1 - refund rate), apply the blended net processor fee gross-up based on your expected fee-cover opt-in rate, and finally subtract only signed, written matching grants capped at their contract ceiling. Document every assumption with a revision date and reviewer name so post-campaign reviews measure actual variance instead of relying on memory.',
-          'Use the GiveBench fee calculator and DN01-DN10 rule checker to test these exact thresholds offline inside your browser before publishing any campaign summary. Remember that GiveBench does not store donor records on external servers when running local CSV checks and never generates official tax receipts; it exists strictly to make your planning arithmetic repeatable and auditable.',
+          'Use the GiveBench fee calculator and GV01-GV10 rule checker to test these exact thresholds offline inside your browser before publishing any campaign summary. Remember that GiveBench does not store donor records on external servers when running local CSV checks and never generates official tax receipts; it exists strictly to make your planning arithmetic repeatable and auditable.',
         ],
         table: {
           headers: ['Budget Line Item', 'Base Assumption', 'Conservative Case', 'Dollar Impact ($40k Net)', 'Review Owner'],
@@ -203,7 +203,7 @@ export default {
         paragraphs: [
           '在印制海报、排期邮件或嵌入网页进度卡前，运营负责人应完成一次压力测试，逐项核对净目标、退款与重复记录预留、手续费波动、配捐封顶以及周边寄送开销。许多团队看到进度条到了 100% 便提前庆祝，结账时才发现退款、刷卡费与帆布包邮费拉低了 11% 的可用总额。',
           '稳妥的计算顺序是从不可退让的净拨款额出发（如净交付 40,000 美元），先加回预计周边履约成本，除以 (1 - 退款率)，再按预期补贴率计入手续费差额，最后扣减已签署书面承诺的配捐金额。所有假设都应标注修订日期与复核人，便于结束后对照真实偏差。',
-          '借助 GiveBench 费用计算器与 DN01–DN10 风险规则检查，可在浏览器本地重复核算以上边界。GiveBench 不在外部服务器留存认捐个人资料，也不出具任何正式税务票据，仅供规划核算与内部核查参考。',
+          '借助 GiveBench 费用计算器与 GV01–GV10 风险规则检查，可在浏览器本地重复核算以上边界。GiveBench 不在外部服务器留存认捐个人资料，也不出具任何正式税务票据，仅供规划核算与内部核查参考。',
         ],
         table: {
           headers: ['预算明细项', '基准假设', '保守假设', '$40k 净额影响', '复核人角色'],
